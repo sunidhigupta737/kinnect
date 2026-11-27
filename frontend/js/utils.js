@@ -1,4 +1,4 @@
-const API = 'http://localhost:8000/api';
+const API = 'https://kinnect-web.onrender.com/api';
 
 function getToken() { return localStorage.getItem('kinnect_token'); }
 function setToken(token) { localStorage.setItem('kinnect_token', token); }
